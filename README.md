@@ -1,4 +1,4 @@
-#  StockWatch - Automated Expiry Tracker 🛒
+#  StockWatch - Automated Expiry Tracker 
 
 StockWatch is a full-stack web application designed to automate the process of tracking product expiry dates for both retail businesses and households. It leverages cloud-based Optical Character Recognition (OCR) to read dates from product labels, helping to reduce food waste and improve inventory management.
 
@@ -16,7 +16,7 @@ StockWatch is a full-stack web application designed to automate the process of t
 
 ---
 
-## 🛠️ Built With
+##  Built With
 
 This project was built using the MERN stack and several powerful APIs:
 
