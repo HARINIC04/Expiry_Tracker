@@ -1,0 +1,333 @@
+/* src/components/Dashboard.css */
+.dashboard-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+}
+
+.dashboard-content {
+  display: flex;
+  gap: 40px;
+}
+
+.item-form-container, .item-list-container {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.item-form-container {
+  flex: 1;
+}
+
+.item-list-container {
+  flex: 2;
+}
+
+.item-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.item-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.item-form button {
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.item-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border-left-width: 5px;
+  border-left-style: solid;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.item-info span {
+  font-size: 0.9em;
+  color: #555;
+}
+
+.item-actions button {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Color Coding */
+.item-card.safe { border-left-color: #28a745; } /* Green */
+.item-card.nearing-expiry { border-left-color: #ffc107; } /* Orange */
+.item-card.expired { border-left-color: #dc3545; background-color: #f8d7da; } /* Red */
+/* Add to the bottom of src/components/Dashboard.css */
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+}
+
+.find-recipes-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.find-recipes-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.recipes-container {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.recipe-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: left;
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.recipe-card-content {
+  padding: 15px;
+}
+
+.recipe-card h3 {
+  margin-top: 0;
+  font-size: 1.1em;
+  min-height: 40px; /* To align titles */
+}
+
+.recipe-card a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+/* Add to the bottom of src/components/Dashboard.css */
+
+.item-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-btn {
+  background-color: #17a2b8 !important; /* Use !important to override other button styles */
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 500px;
+}
+
+.modal-content h2 {
+  margin-top: 0;
+}
+
+.modal-content form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.modal-content input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.modal-actions button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.modal-actions button[type="submit"] {
+  background-color: #007bff;
+  color: white;
+}
+
+.modal-actions button[type="button"] {
+  background-color: #6c757d;
+  color: white;
+}
+/* Add to bottom of src/components/Dashboard.css */
+
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.summary-card h4 {
+  margin: 0;
+  font-size: 1em;
+  color: #555;
+  font-weight: normal;
+}
+
+.summary-card .count {
+  font-size: 2em;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Colors for the count */
+.summary-card.safe .count { color: #28a745; }
+.summary-card.approaching .count { color: #ffc107; }
+.summary-card.expired .count { color: #dc3545; }
+/* Add to bottom of src/components/Dashboard.css */
+
+.item-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.item-table th, .item-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.item-table th {
+  background-color: #f8f9fa;
+  font-weight: bold;
+}
+
+.item-table .item-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.status-pill {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  font-weight: bold;
+  color: white;
+}
+
+.status-pill.safe {
+  background-color: #28a745;
+}
+.status-pill.nearing-expiry {
+  background-color: #ffc107;
+  color: #333;
+}
+.status-pill.expired {
+  background-color: #dc3545;
+}
+/* Add to bottom of src/components/Dashboard.css */
+.summary-card .card-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1em;
+    color: #555;
+    font-weight: normal;
+}
