@@ -30,7 +30,7 @@ This project was built using the MERN stack and several powerful APIs:
 
 ---
 
-## ⚙️ Getting Started
+##  Getting Started
 
 To get a local copy up and running, follow these simple steps.
 
